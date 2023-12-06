@@ -1,0 +1,2 @@
+Welcome to the Capstone wiki!
+[Friends Travel](https://www.figma.com/proto/8BzWK1YTsFyQFAztylyLCm/FRIENDLY-TRAVEL?page-id=0%3A1&type=design&node-id=2-15&viewport=-885%2C190%2C0.7&t=AGBsIMq3Q2SVrGbZ-1&scaling=scale-down&starting-point-node-id=2%3A15&mode=design)
